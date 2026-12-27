@@ -11,6 +11,9 @@ module.exports = {
     .bigger {
       font-size: 120%;
     }
+    h4 {
+      break-after: avoid;
+    }
     hr {
       margin: 1.5em 0;
     }
