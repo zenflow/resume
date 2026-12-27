@@ -14,7 +14,7 @@
 
 <div align="center" class="bigger">
   <strong>Email</strong>
-  <a href="mailto:zenflow87@gmail.com">zenflow87@gmail.com</a>
+  <a href="mailto:hello@matthewbrunetti.com">hello@matthewbrunetti.com</a>
   •
   <strong>Phone</strong>
   1-705-210-9826
