@@ -18,7 +18,7 @@
   •
   <strong>Phone</strong>
   1-705-210-9826
-  •
+  <br/>
   <strong>GitHub</strong>
   <a href="https://github.com/zenflow">@zenflow</a>
   •
